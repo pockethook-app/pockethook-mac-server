@@ -37,7 +37,7 @@ PocketHook also has a built-in guide that works offline.
 
 ## Problems and questions
 
-Open an [issue](https://github.com/pockethook-app/pockethook-mac-server/issues) or write to [info@pockethook.app](mailto:info@pockethook.app). Please don't post logs, keys or anything private in an issue.
+Ask questions and share ideas in [Discussions](https://github.com/pockethook-app/pockethook-mac-server/discussions). Report a bug by opening an [issue](https://github.com/pockethook-app/pockethook-mac-server/issues), or write to [info@pockethook.app](mailto:info@pockethook.app). Please don't post logs, keys or anything private in either.
 
 To report a security problem, write to info@pockethook.app instead of opening a public issue.
 
