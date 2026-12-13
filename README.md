@@ -47,4 +47,4 @@ To report a security problem, write to info@pockethook.app instead of opening a 
 - [PocketHook for iPhone](https://apps.apple.com/app/pockethook/id6761634641)
 - [PocketHook SDK](https://github.com/pockethook-app/pockethook-sdk), to build your own server
 
-PocketHook Mac Server is free to use. It is not open source. The open-source software it is built with is listed, with its licences, in the app under Updates › «Acknowledgements».
+PocketHook Mac Server is free to use under the [PocketHook Terms of Use](https://pockethook.app/terms/) ([privacy policy](https://pockethook.app/privacy/)). It is not open source: see [LICENSE](LICENSE). The open-source software it is built with is listed, with its licences, in the app under Updates › «Acknowledgements».
